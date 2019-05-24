@@ -16,6 +16,6 @@ The micro-controller on the Arduino is from Atmel company. This piece of hardwar
 ***
 
 ## Powering the Arduino: 5V is not all!
-I started to use the wall plug and immediately seen a lot of "activity" on the LCD: it was "noise" from the power unit. When plugged to a standard computer 5V USB connector, the LCD was dead flat. Lesson is: "Use a free noise power", if not, you will see more "noise" than music on your LCD. In other termes: **Quality power matters**
+I started to use the wall plug and immediately seen a lot of "activity" on the LCD: it was "noise" from the power unit. When plugged to a standard computer 5V USB connector, the LCD was dead flat. Lesson is: "Use a free noise power", if not, you will see more "noise" than music on your LCD. In other termes: **Power quality matters**
 
 
