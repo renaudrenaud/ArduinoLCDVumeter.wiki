@@ -13,3 +13,9 @@ A lot of cables are just "power" cable. It means you will never be able to push 
 ### Old bootloader
 The micro-controller on the Arduino is from Atmel company. This piece of hardware is prepared to be used as an Arduino with injection of a small part of code. The version of this code as changed. If you have an old version in your Arduino, and you do not select "old bootloader" with the IDE, you will never be able to inject your own code in the Arduino.
 
+***
+
+## Powering the Arduino: 5V is not all!
+I started to use the wall plug and immediately seen a lot of "activity" on the LCD: it was "noise" from the power unit. When plugged to a standard computer 5V USB connector, the LCD was dead flat. Lesson is: "Use a free noise power", if not, you will see more "noise" than music on your LCD. In other termes: **Quality power matters**
+
+
