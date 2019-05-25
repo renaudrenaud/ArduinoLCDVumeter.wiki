@@ -1,8 +1,8 @@
 ## Arduino IDE
 
-I can write I hate the Arduino IDE. There is no visible difference between the actual version and what I used in 2012. More than this, I am sure the awful IDE is producing low quality code. Anyway, this is for an Arduino, so it is not so important.
+I can write I hate the Arduino IDE. There is no visible difference between the actual version and what I used in 2012. More than this, I am sure the awful IDE is producing low quality code because the lack of functions. Struggling with the IDE, I decided to search a plugin for [Visual Studio Code](https://code.visualstudio.com/) and... It is here! So I invite you to use Visual Studio Code and the Arduino Plugin instead of Arduino IDE. 
 
-Well, I wasted my time with other projects on these points:
+Well, I wasted my time with other projects on these following points...
 
 ### Arduino IDE Version
 Depending on the version, Arduino IDE is more or less restrictive. It means what was working two years ago is no more working. You can either re-code or use an old version. If you are a beginner, it is a pure nightmare, and when your objective is education, you really miss the point
